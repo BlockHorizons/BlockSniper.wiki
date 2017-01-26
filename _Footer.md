@@ -1,1 +1,1 @@
-Copyright (c) Sandertv
+Copyright © Sandertv 2017

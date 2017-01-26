@@ -68,6 +68,6 @@ The BlockSniper command allows you to list or change some plugin related stuff. 
 
 |Command|Usage|Description|Aliases|
 |-------|-----|-----------|-------|
-|/blocksniper|/blocksniper [language]|Get information or change things related to BlockSniper|/bs|
+|/blocksniper|/blocksniper [language] [lang]|Get information or change things related to BlockSniper|/bs|
 
 ---

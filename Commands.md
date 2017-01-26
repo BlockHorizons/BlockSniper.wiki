@@ -1,6 +1,6 @@
 # BlockSniper Commands
 
-Every available command will be listed here. 
+Every command available will be listed here. 
 
 ---
 

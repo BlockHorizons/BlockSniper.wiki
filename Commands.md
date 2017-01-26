@@ -54,3 +54,20 @@ The Paste command allows pasting the latest copy or template from a file to your
 
 ---
 
+### Undo Command
+The Undo Command allows you to revert the last modification done, for when you make a mistake.
+
+|Command|Usage|Description|Aliases|
+|-------|-----|-----------|-------|
+|/undo|/undo|Undoes the last modification done||
+
+---
+
+### BlockSniper Command
+The BlockSniper command allows you to list or change some plugin related stuff. You can change the language in game with this command.
+
+|Command|Usage|Description|Aliases|
+|-------|-----|-----------|-------|
+|/blocksniper|/blocksniper [language]|Get information or change things related to BlockSniper|/bs|
+
+---

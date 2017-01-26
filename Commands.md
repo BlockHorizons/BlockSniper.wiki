@@ -2,7 +2,9 @@
 
 Every available command will be listed here. 
 
-### Brush command
+---
+
+### Brush Command
 |Command|Usage|Description|Aliases|
 |-------|-----|-----------|-------|
 |/brush|/brush <parameter> <value>|Changes properties of the Brush|/b|
@@ -17,3 +19,7 @@ Every available command will be listed here.
 |Height|height <number>|Changes the brush height for cylinders and cuboids|1|
 |Obsolete|obsolete <block>|Changes the brush obsolete for replacing|Air|
 |Perfect|perfect <0/1>|Changes spheres to (non-)perfect spheres|1(true)|
+
+---
+
+### Clone Command

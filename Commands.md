@@ -23,3 +23,6 @@ Every available command will be listed here.
 ---
 
 ### Clone Command
+|Command|Usage|Description|Aliases|
+|-------|-----|-----------|-------|
+|/clone|/clone <parameter> <radiusXheight> [name]|Clones the area you are watching||

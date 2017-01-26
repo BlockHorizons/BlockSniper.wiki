@@ -32,9 +32,25 @@ The Clone command allows copying or making a template from the given selection. 
 |/clone|/clone [parameter] [radiusXheight] [name]|Clones the area you are watching||
 
 #### Parameters
-|Parameter|Usage|Description|Default|
-|---------|-----|-----------|-------|
+|Parameter|Usage|Description|
+|---------|-----|-----------|
 |Template|template [radiusXheight] [name]|Clones the block selection to a sharable file in the templates folder|
 |Copy|copy [radiusXheight]|Clones the block selection virtually to paste later|
 
 ---
+
+### Paste Command
+The Paste command allows pasting the latest copy or template from a file to your world. Templates can be downloaded from other sources to paste in your world.
+
+|Command|Usage|Description|Aliases|
+|-------|-----|-----------|-------|
+|/paste|/paste [parameter] [name]|Pastes the given copy or template on the location looked at||
+
+#### Parameters
+|Parameter|Usage|Description|
+|---------|-----|-----------|
+|Template|template [name]|Imports the given template from the file and pastes it on the location looked at|
+|Copy|copy|Pastes the latest copy on the location looked at|
+
+---
+

@@ -7,11 +7,11 @@ BlockSniper has a lot of commands, subcommands and information. These can all be
 ## Quick Navigation
 
 * [Commands](https://github.com/Sandertv/BlockSniper/wiki/Commands)
-  + Brush
-  + Clone
-  + Paste
-  + Undo
-  + BlockSniper
+  + [Brush](https://github.com/Sandertv/BlockSniper/wiki/Commands#brush-command)
+  + [Clone](https://github.com/Sandertv/BlockSniper/wiki/Commands#clone-command)
+  + [Paste](https://github.com/Sandertv/BlockSniper/wiki/Commands#paste-command)
+  + [Undo](https://github.com/Sandertv/BlockSniper/wiki/Commands#undo-command)
+  + [BlockSniper](https://github.com/Sandertv/BlockSniper/wiki/Commands#blocksniper-command)
 * [Types and Shapes](https://github.com/Sandertv/BlockSniper/wiki/Types-and-Shapes)
   + Shapes
   + Types

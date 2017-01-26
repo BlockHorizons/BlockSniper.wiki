@@ -1,6 +1,6 @@
 * [Home](https://github.com/Sandertv/BlockSniper/wiki)
 * [Commands](https://github.com/Sandertv/BlockSniper/wiki/Commands)
-  + Brush
+  + [Brush](https://github.com/Sandertv/BlockSniper/wiki/Commands#brush-command)
   + Clone
   + Paste
   + Undo

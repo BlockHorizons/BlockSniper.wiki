@@ -1,4 +1,4 @@
-# BlockSniper Types and Shapes
+# BlockSniper Types and Shapes<a href="https://github.com/Sandertv/BlockSniper"><img src="https://github.com/Sandertv/BlockSniper/blob/master/resources/BlockSniperLogo.png" width="50" height="50" align="right"></a>
 BlockSniper separates brushing in two groups; Shapes, and Types. Shapes are the basic shapes in which the Types can be executed. This means, that every type can be executed in any type. Some types could give a nicer result when executing in a different shape.
 
 ### Shapes

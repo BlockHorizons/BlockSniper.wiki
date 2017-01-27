@@ -1,4 +1,4 @@
-# Welcome to the BlockSniper wiki!
+# Welcome to the BlockSniper wiki! [BlockSniper icon](resources/BlockSniperIcon.png)
 
 BlockSniper has a lot of commands, subcommands and information. These can all be found in this wiki. Even though the README contains most of the information, the wiki has some very important information too.
 

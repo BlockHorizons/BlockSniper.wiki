@@ -6,6 +6,6 @@
   + [Undo](https://github.com/Sandertv/BlockSniper/wiki/Commands#undo-command)
   + [BlockSniper](https://github.com/Sandertv/BlockSniper/wiki/Commands#blocksniper-command)
 * [Types and Shapes](https://github.com/Sandertv/BlockSniper/wiki/Types-and-Shapes)
-  + Shapes
-  + Types
+  + [Shapes](https://github.com/Sandertv/BlockSniper/wiki/Types-and-Shapes#shapes)
+  + [Types](https://github.com/Sandertv/BlockSniper/wiki/Types-and-Shapes#types)
 * [Tips and Tricks](https://github.com/Sandertv/BlockSniper/wiki/Tips-and-Tricks)

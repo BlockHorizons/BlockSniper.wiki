@@ -1,6 +1,4 @@
-# Welcome to the BlockSniper wiki! ![BlockSniper Logo](https://github.com/Sandertv/BlockSniper/blob/master/resources/BlockSniperLogo.png)
-
-<img src="https://github.com/Sandertv/BlockSniper/blob/master/resources/BlockSniperLogo.png" width="50" height="50">
+# Welcome to the BlockSniper wiki! <img src="https://github.com/Sandertv/BlockSniper/blob/master/resources/BlockSniperLogo.png" width="50" height="50">
 
 BlockSniper has a lot of commands, subcommands and information. These can all be found in this wiki. Even though the README contains most of the information, the wiki has some very important information too.
 

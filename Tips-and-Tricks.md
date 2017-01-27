@@ -1,1 +1,1 @@
-# Tips and Tricks
+# BlockSniper Tips and Tricks<a href="https://github.com/Sandertv/BlockSniper"><img src="https://github.com/Sandertv/BlockSniper/blob/master/resources/BlockSniperLogo.png" width="50" height="50" align="right"></a>

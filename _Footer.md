@@ -1,1 +1,1 @@
-Copyright (c) Sandertv 2017
+Copyright (c) Sandertv 2017 <a href="https://github.com/Sandertv/BlockSniper"><img src="https://github.com/Sandertv/BlockSniper/blob/master/resources/BlockSniperLogo.png" width="5" height="5" align="right"></a>

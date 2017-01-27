@@ -6,6 +6,7 @@ BlockSniper has a lot of commands, subcommands and information. These can all be
 
 ## Quick Navigation
 
+* [Brush](https://github.com/Sandertv/BlockSniper/wiki/Brush)
 * [Commands](https://github.com/Sandertv/BlockSniper/wiki/Commands)
   + [Brush](https://github.com/Sandertv/BlockSniper/wiki/Commands#brush-command)
   + [Clone](https://github.com/Sandertv/BlockSniper/wiki/Commands#clone-command)

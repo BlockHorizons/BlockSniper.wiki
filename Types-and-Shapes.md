@@ -1,1 +1,25 @@
-# Types and Shapes
+# BlockSniper Types and Shapes
+BlockSniper separates brushing in two groups; Shapes, and Types. Shapes are the basic shapes in which the Types can be executed. This means, that every type can be executed in any type. Some types could give a nicer result when executing in a different shape.
+
+### Shapes
+|Shape|Description|Permission|
+|-----|-----------|----------|
+|Cube|Selects a cube area around the target block|blocksniper.shape.cube|
+|Sphere|Selects a sphere area around the target block|blocksniper.shape.sphere|
+|Cuboid|Selects a cuboid area around the target block, height required|blocksniper.shape.cuboid|
+|Cylinder|Selects a cylinder area around the target block, height required|blocksniper.shape.cylinder|
+
+### Types
+|Type|Description|Permission|
+|----|-----------|----------|
+|Fill|Fills the selection completely with brush blocks|blocksniper.type.fill|
+|Clean|Cleans the landscape from any non-natural block|blocksniper.type.clean|
+|Drain|Drains liquid blocks, this includes lava and water|blocksniper.type.drain|
+|Flatten|Flattens the terrain around the target block|blocksniper.type.flatten|
+|Layer|Lays a thin layer of brush blocks on top of the terrain|blocksniper.type.layer|
+|LeafBlower|Blows away all plants, including flowers|blocksniper.type.leafblower|
+|Overlay|Lays a layer of brush block over the terrain|blocksniper.type.overlay|
+|Replace|Replaces blocks for other blocks|blocksniper.type.replace|
+
+There are more types and possibly shapes coming very soon.
+

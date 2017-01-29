@@ -7,9 +7,9 @@ Every command available will be listed here.
 ### Brush Command
 The brush command allows you to change properties of the Brush, which is a Golden Carrot. The Brush command is the most important command of BlockSniper.
 
-|Command|Usage|Description|Aliases|
-|-------|-----|-----------|-------|
-|/brush|/brush <parameter> <value>|Changes properties of the Brush|/b|
+|Command|Usage|Description|Aliases|Permission|
+|-------|-----|-----------|-------|----------|
+|/brush|/brush <parameter> <value>|Changes properties of the Brush|/b|blocksniper.command.brush
 
 #### Parameters
 |Parameter|Usage|Description|Default|
@@ -27,9 +27,9 @@ The brush command allows you to change properties of the Brush, which is a Golde
 ### Clone Command
 The Clone command allows copying or making a template from the given selection. If you chose a template, it will be saved to a file and a name for the template needs to be given. If you chose a copy, no name is needed.
 
-|Command|Usage|Description|Aliases|
-|-------|-----|-----------|-------|
-|/clone|/clone [parameter] [radiusXheight] [name]|Clones the area you are watching||
+|Command|Usage|Description|Aliases|Permission|
+|-------|-----|-----------|-------|----------|
+|/clone|/clone [parameter] [radiusXheight] [name]|Clones the area you are watching||blocksniper.command.clone|
 
 #### Parameters
 |Parameter|Usage|Description|
@@ -42,9 +42,9 @@ The Clone command allows copying or making a template from the given selection. 
 ### Paste Command
 The Paste command allows pasting the latest copy or template from a file to your world. Templates can be downloaded from other sources to paste in your world.
 
-|Command|Usage|Description|Aliases|
-|-------|-----|-----------|-------|
-|/paste|/paste [parameter] [name]|Pastes the given copy or template on the location looked at||
+|Command|Usage|Description|Aliases|Permission|
+|-------|-----|-----------|-------|----------|
+|/paste|/paste [parameter] [name]|Pastes the given copy or template on the location looked at||blocksniper.command.paste|
 
 #### Parameters
 |Parameter|Usage|Description|
@@ -57,17 +57,17 @@ The Paste command allows pasting the latest copy or template from a file to your
 ### Undo Command
 The Undo Command allows you to revert the last modification done, for when you make a mistake.
 
-|Command|Usage|Description|Aliases|
-|-------|-----|-----------|-------|
-|/undo|/undo|Undoes the last modification done||
+|Command|Usage|Description|Aliases|Permission|
+|-------|-----|-----------|-------|----------|
+|/undo|/undo|Undoes the last modification done||blocksniper.command.undo
 
 ---
 
 ### BlockSniper Command
 The BlockSniper command allows you to list or change some plugin related stuff. You can change the language in game with this command.
 
-|Command|Usage|Description|Aliases|
-|-------|-----|-----------|-------|
-|/blocksniper|/blocksniper [language] [lang]|Get information or change things related to BlockSniper|/bs|
+|Command|Usage|Description|Aliases|Permission|
+|-------|-----|-----------|-------|----------|
+|/blocksniper|/blocksniper [language] [lang]|Get information or change things related to BlockSniper|/bs|blocksniper.command.blocksniper|
 
 ---

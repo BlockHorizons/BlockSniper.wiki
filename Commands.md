@@ -12,15 +12,15 @@ The brush command allows you to change properties of the Brush, which is a Golde
 |/brush|/brush <parameter> <value>|Changes properties of the Brush|/b|blocksniper.command.brush
 
 #### Parameters
-|Parameter|Usage|Description|Default|
-|---------|-----|-----------|-------|
-|Size|size [number]|Changes the brush size|1|
-|Shape|shape [shape]|Changes the brush shape|Sphere|
-|Type|type [type]|Changes the brush type|Fill|
-|Blocks|blocks [block[,block2]]|Changes the brush blocks|Stone|
-|Height|height [number]|Changes the brush height for cylinders and cuboids|1|
-|Obsolete|obsolete [block]|Changes the brush obsolete for replacing|Air|
-|Perfect|perfect [0/1]|Changes spheres to (non-)perfect spheres|1(true)|
+|Parameter|Usage|Description|Default|Alias|
+|---------|-----|-----------|-------|-----|
+|Size|size [number]|Changes the brush size|1|si|
+|Shape|shape [shape]|Changes the brush shape|Sphere|sh|
+|Type|type [type]|Changes the brush type|Fill|ty|
+|Blocks|blocks [block[,block2]]|Changes the brush blocks|Stone|bl|
+|Height|height [number]|Changes the brush height for cylinders and cuboids|1|he|
+|Obsolete|obsolete [block]|Changes the brush obsolete for replacing|Air|ob|
+|Perfect|perfect [0/1]|Changes spheres to (non-)perfect spheres|1(true)|pe|
 
 ---
 

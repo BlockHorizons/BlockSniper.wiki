@@ -5,7 +5,7 @@ Every command available will be listed here.
 ---
 
 ### Brush Command
-The brush command allows you to change properties of the Brush, which is a Golden Carrot. The Brush command is the most important command of BlockSniper.
+The brush command allows you to change properties of the Brush, which is a Golden Carrot. The Brush command is the most important command of BlockSniper. For a full list of types and shapes, please refer to the [Types and Shapes Documentation](https://github.com/Sandertv/BlockSniper/wiki/Types-and-Shapes).
 
 |Command|Usage|Description|Aliases|Permission|
 |-------|-----|-----------|-------|----------|
@@ -21,7 +21,6 @@ The brush command allows you to change properties of the Brush, which is a Golde
 |Height|height [number]|Changes the brush height for cylinders and cuboids|1|he|
 |Obsolete|obsolete [block]|Changes the brush obsolete for replacing|Air|ob|
 |Perfect|perfect [0/1]|Changes spheres to (non-)perfect spheres|1(true)|pe|
-For a full list of types and shapes, please refer to the [Types and Shapes Documentation](https://github.com/Sandertv/BlockSniper/wiki/Types-and-Shapes)
 ---
 
 ### Clone Command

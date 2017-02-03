@@ -9,7 +9,7 @@ The brush command allows you to change properties of the Brush, which is a Golde
 
 |Command|Usage|Description|Aliases|Permission|
 |-------|-----|-----------|-------|----------|
-|/brush|/brush <parameter> <value>|Changes properties of the Brush|/b|blocksniper.command.brush
+|/brush|/brush [parameter] [value]|Changes properties of the Brush|/b|blocksniper.command.brush
 
 #### Parameters
 |Parameter|Usage|Description|Default|Alias|

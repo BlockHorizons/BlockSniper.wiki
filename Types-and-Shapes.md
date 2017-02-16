@@ -24,7 +24,7 @@ BlockSniper separates brushing in two groups; Shapes, and Types. Shapes are the 
 |Biome|Changes the biome of the blocks*|blocksniper.type.biome|
 |CleanEntities|Clears all entities laying on the ground(except players)|blocksniper.type.cleanentities|
 
-* Biome brush is known to not show up immediately. To see the result, load the chunk by teleporting away.
+* Biome brush is known to not show up immediately. To see the result, reload the chunk by teleporting away.
 
 There are more types and possibly shapes coming very soon.
 

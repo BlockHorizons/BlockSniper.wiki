@@ -18,9 +18,11 @@ The brush command allows you to change properties of the Brush, which is a Golde
 |Shape|shape [shape]|Changes the brush shape|Sphere|sh|
 |Type|type [type]|Changes the brush type|Fill|ty|
 |Blocks|blocks [block[,block2]]|Changes the brush blocks|Stone|bl|
-|Height|height [number]|Changes the brush height for cylinders and cuboids|1|he|
+|Height|height [number]|Changes the brush height for cylinders and cuboids|1(true)|he|
 |Obsolete|obsolete [block]|Changes the brush obsolete for replacing|Air|ob|
 |Perfect|perfect [0/1]|Changes spheres to (non-)perfect spheres|1(true)|pe|
+|Decrement|decrement [0/1]|Changes brush to decrementing brush|0(false)|de|
+|Biome|biome [name]|Changes the biome for biome brush|plains|bi|
 ---
 
 ### Clone Command

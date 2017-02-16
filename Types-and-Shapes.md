@@ -20,6 +20,11 @@ BlockSniper separates brushing in two groups; Shapes, and Types. Shapes are the 
 |LeafBlower|Blows away all plants, including flowers|blocksniper.type.leafblower|
 |Overlay|Lays a layer of brush block over the terrain|blocksniper.type.overlay|
 |Replace|Replaces blocks for other blocks|blocksniper.type.replace|
+|Melt|Melts away blocks with more than 3 sides open|blocksniper.type.melt|
+|Biome|Changes the biome of the blocks*|blocksniper.type.biome|
+|CleanEntities|Clears all entities laying on the ground(except players)|blocksniper.type.cleanentities|
+
+* Biome brush is known to not show up immediately. To see the result, load the chunk by teleporting away.
 
 There are more types and possibly shapes coming very soon.
 

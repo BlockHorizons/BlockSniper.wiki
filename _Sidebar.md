@@ -9,4 +9,4 @@
 * [Types and Shapes](https://github.com/Sandertv/BlockSniper/wiki/Types-and-Shapes)
   + [Shapes](https://github.com/Sandertv/BlockSniper/wiki/Types-and-Shapes#shapes)
   + [Types](https://github.com/Sandertv/BlockSniper/wiki/Types-and-Shapes#types)
-* [Tips and Tricks](https://github.com/Sandertv/BlockSniper/wiki/Tips-and-Tricks)
+* [Tips and Examples](https://github.com/Sandertv/BlockSniper/wiki/Tips-and-Examples)

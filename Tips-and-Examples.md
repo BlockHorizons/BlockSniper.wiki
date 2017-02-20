@@ -2,5 +2,7 @@
 
 BlockSniper is currently in need for some good examples! If you happen to be a youtuber, and want to show off the plugin, please do so and show what you can make with the plugin!
 
-**Creating a Mountain with BlockSniper:**
+=====
+
+**Creating a Mountain with BlockSniper:**<br>
 [Youtube Video](https://youtu.be/G3SB8ZNpphI)

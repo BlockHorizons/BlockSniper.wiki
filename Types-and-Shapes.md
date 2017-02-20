@@ -12,8 +12,8 @@ BlockSniper separates brushing in two groups; Shapes, and Types. Shapes are the 
 ### Types
 |Type|Description|Permission|
 |----|-----------|----------|
-|Fill|Fills the selection completely with brush blocks|blocksniper.type.fill|
-|Clean|Cleans the landscape from any non-natural block|blocksniper.type.clean|
+|Fill|Fills the entire selection with brush blocks|blocksniper.type.fill|
+|Clean|Cleans the landscape from any non-natural blocks|blocksniper.type.clean|
 |Drain|Drains liquid blocks, this includes lava and water|blocksniper.type.drain|
 |Flatten|Flattens the terrain around the target block|blocksniper.type.flatten|
 |Layer|Lays a thin layer of brush blocks on top of the terrain|blocksniper.type.layer|

@@ -15,6 +15,7 @@ The brush command allows you to change properties of the Brush, which is a Golde
 |Parameter|Usage|Description|Default|Alias|
 |---------|-----|-----------|-------|-----|
 |Preset|preset [new/delete/list]|Add, delete or list presets|-|pr|
+|Reset|reset|Resets brush to default|-|re|
 |Size|size [number]|Changes the brush size|1|si|
 |Shape|shape [shape]|Changes the brush shape|Sphere|sh|
 |Type|type [type]|Changes the brush type|Fill|ty|
@@ -22,7 +23,8 @@ The brush command allows you to change properties of the Brush, which is a Golde
 |Height|height [number]|Changes the brush height for cylinders and cuboids|1(true)|he|
 |Obsolete|obsolete [block[,block2]]|Changes the brush obsolete for replacing|Air|ob|
 |Perfect|perfect [0/1]|Changes spheres to (non-)perfect spheres|1(true)|pe|
-|Decrement|decrement [0/1]|Changes brush to decrementing brush|0(false)|de|
+|Decrement|decrement [0/1]|Changes brush to (non-)decrementing brush|0(false)|de|
+|Hollow|hollow [0/1]|Changes brush to (non-)hollow brush|0(false)|ho|
 |Biome|biome [name]|Changes the biome for biome brush|plains|bi|
 ---
 

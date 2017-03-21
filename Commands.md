@@ -68,10 +68,10 @@ The Undo Command allows you to revert the last modification done, for when you m
 ---
 
 ### BlockSniper Command
-The BlockSniper command allows you to list or change some plugin related stuff. You can change the language in game with this command.
+The BlockSniper command allows you to list or change some plugin related stuff.
 
 |Command|Usage|Description|Aliases|Permission|
 |-------|-----|-----------|-------|----------|
-|/blocksniper|/blocksniper [language] [lang]|Get information or change things related to BlockSniper|/bs|blocksniper.command.blocksniper|
+|/blocksniper|/blocksniper [reload]|Get information or reload BlockSniper|/bs|blocksniper.command.blocksniper|
 
 ---

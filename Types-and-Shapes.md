@@ -23,6 +23,10 @@ BlockSniper separates brushing in two groups; Shapes, and Types. Shapes are the 
 |Melt|Melts away blocks with more than 3 sides open|blocksniper.type.melt|
 |Biome|Changes the biome of the blocks*|blocksniper.type.biome|
 |CleanEntities|Clears all entities laying on the ground(except players)|blocksniper.type.cleanentities|
+|Raise|Raises the selected blocks up by one|blocksniper.type.raise|
+|Expand|Expands terrain outwards|blocksniper.type.expand|
+|FlattenAll|Flattens the terrain around the target, and clears blocks above it|blocksniper.type.flattenall|
+|TopLayer|Lays a layer of blocks on the top of terrain, uses height for a bigger layer|blocksniper.type.toplayer|
 
 * Biome brush is known to not show up immediately. To see the result, reload the chunk by teleporting away.
 

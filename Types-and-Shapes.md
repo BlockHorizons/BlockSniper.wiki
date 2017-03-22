@@ -27,6 +27,7 @@ BlockSniper separates brushing in two groups; Shapes, and Types. Shapes are the 
 |Expand|Expands terrain outwards|blocksniper.type.expand|
 |FlattenAll|Flattens the terrain around the target, and clears blocks above it|blocksniper.type.flattenall|
 |TopLayer|Lays a layer of blocks on the top of terrain, uses height for a bigger layer|blocksniper.type.toplayer|
+|ReplaceAll|Replaces all non-air and non-plant blocks with brush blocks|blocksniper.type.replaceall|
 
 * Biome brush is known to not show up immediately. To see the result, reload the chunk by teleporting away.
 

@@ -63,7 +63,7 @@ The Undo Command allows you to revert the last modification done, for when you m
 
 |Command|Usage|Description|Aliases|Permission|
 |-------|-----|-----------|-------|----------|
-|/undo|/undo|Undoes the last modification done||blocksniper.command.undo
+|/undo|/undo [amount]|Undoes the last modification done||blocksniper.command.undo
 
 ---
 

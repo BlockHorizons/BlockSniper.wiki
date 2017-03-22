@@ -72,6 +72,6 @@ The BlockSniper command allows you to list or change some plugin related stuff.
 
 |Command|Usage|Description|Aliases|Permission|
 |-------|-----|-----------|-------|----------|
-|/blocksniper|/blocksniper [reload]|Get information or reload BlockSniper|/bs|blocksniper.command.blocksniper|
+|/blocksniper|/blocksniper [reload/language] [lang]|Get information or change things related to the plugin|/bs|blocksniper.command.blocksniper|
 
 ---

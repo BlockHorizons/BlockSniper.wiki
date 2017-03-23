@@ -1,1 +1,1 @@
-Copyright (c) Sandertv 2017
+Copyright (c) BlockHorizons 2017

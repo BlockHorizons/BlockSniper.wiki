@@ -26,6 +26,7 @@ The brush command allows you to change properties of the Brush, which is a Golde
 |Decrement|decrement [0/1]|Changes brush to (non-)decrementing brush|0(false)|de|
 |Hollow|hollow [0/1]|Changes brush to (non-)hollow brush|0(false)|ho|
 |Biome|biome [name]|Changes the biome for biome brush|plains|bi|
+|Tree|tree [name/ID]|Changes the tree type for tree brush|oak|tr|
 ---
 
 ### Clone Command

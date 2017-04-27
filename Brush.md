@@ -3,4 +3,4 @@ BlockSniper's main purpose is making editing your world very easy and fast. This
 
 BlockSniper's Brush is very powerful, and giving permission for it should be done with care. BlockSniper is **not** responsible for any harm done using the plugin.
 
-For more information about editing the Brush configurations, head over to the [Brush Command](https://github.com/Sandertv/BlockSniper/wiki/Commands#brush-command) page.
+For more information about editing the Brush properties, head over to the [Brush Command](https://github.com/Sandertv/BlockSniper/wiki/Commands#brush-command) page.

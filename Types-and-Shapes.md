@@ -1,4 +1,4 @@
-# BlockSniper Types and Shapes<a href="https://github.com/Sandertv/BlockSniper"><img src="https://github.com/Sandertv/BlockSniper/blob/master/resources/BlockSniperLogo.png" width="50" height="50" align="right"></a>
+# BlockSniper Types and Shapes<a href="https://github.com/BlockHorizons/BlockSniper"><img src="https://github.com/BlockHorizons/BlockSniper/blob/master/resources/BlockSniperLogo.png" width="50" height="50" align="right"></a>
 BlockSniper separates brushing in two groups; Shapes, and Types. Shapes are the basic shapes in which the Types can be executed. This means, that every type can be executed in any type. Some types could give a nicer result when executing in a different shape.
 
 ### Shapes
@@ -32,6 +32,4 @@ BlockSniper separates brushing in two groups; Shapes, and Types. Shapes are the 
 |Tree|Places a tree on top of the target block|blocksniper.type.tree|
 
 * Biome brush is known to not show up immediately. To see the result, reload the chunk by teleporting away.
-
-There are more types and possibly shapes coming very soon.
 

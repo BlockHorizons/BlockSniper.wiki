@@ -1,4 +1,4 @@
-# Welcome to the BlockSniper wiki! <a href="https://github.com/Sandertv/BlockSniper"><img src="https://github.com/Sandertv/BlockSniper/blob/master/resources/BlockSniperLogo.png" width="50" height="50" align="right"></a>
+# Welcome to the BlockSniper wiki! <a href="https://github.com/BlockHorizons/BlockSniper"><img src="https://github.com/BlockHorizons/BlockSniper/blob/master/resources/BlockSniperLogo.png" width="50" height="50" align="right"></a>
 
 BlockSniper has a lot of commands, subcommands and information. These can all be found in this wiki. The wiki will also teach you how to make using the brush more efficient and fast, which will allow you to make even better creations.
 
@@ -6,7 +6,7 @@ BlockSniper has a lot of commands, subcommands and information. These can all be
 
 ## Quick Navigation
 
-* [Brush](https://github.com/Sandertv/BlockSniper/wiki/Brush)
+* [Brush](https://github.com/BlockHorizons/BlockSniper/wiki/Brush)
 * [Commands](https://github.com/BlockHorizons/BlockSniper/wiki/Commands)
   + [Brush](https://github.com/BlockHorizons/BlockSniper/wiki/Commands#brush-command)
   + [Clone](https://github.com/BlockHorizons/BlockSniper/wiki/Commands#clone-command)

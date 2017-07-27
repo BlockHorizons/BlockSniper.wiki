@@ -16,7 +16,7 @@ BlockSniper has a lot of commands, subcommands and information. These can all be
 * [Types and Shapes](https://github.com/BlockHorizons/BlockSniper/wiki/Types-and-Shapes)
   + [Shapes](https://github.com/BlockHorizons/BlockSniper/wiki/Types-and-Shapes#shapes)
   + [Types](https://github.com/BlockHorizons/BlockSniper/wiki/Types-and-Shapes#types)
-* [Tips and Tricks](https://github.com/BlockHorizons/BlockSniper/wiki/Tips-and-Tricks)
+* [Tips and Examples](https://github.com/BlockHorizons/BlockSniper/wiki/Tips-and-Examples)
 
 
 

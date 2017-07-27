@@ -1,11 +1,11 @@
-# BlockSniper Commands<a href="https://github.com/Sandertv/BlockSniper"><img src="https://github.com/Sandertv/BlockSniper/blob/master/resources/BlockSniperLogo.png" width="50" height="50" align="right"></a>
+# BlockSniper Commands<a href="https://github.com/BlockHorizons/BlockSniper"><img src="https://github.com/BlockHorizons/BlockSniper/blob/master/resources/BlockSniperLogo.png" width="50" height="50" align="right"></a>
 
 Every command available will be listed here. 
 
 ---
 
 ### Brush Command
-The brush command allows you to change properties of the Brush, which is a Golden Carrot. The Brush command is the most important command of BlockSniper. For a full list of types and shapes, please refer to the [Types and Shapes Documentation](https://github.com/Sandertv/BlockSniper/wiki/Types-and-Shapes).
+The brush command allows you to change properties of the Brush, which is a Golden Carrot. The Brush command is the most important command of BlockSniper. For a full list of types and shapes, please refer to the [Types and Shapes Documentation](https://github.com/BlockHorizons/BlockSniper/wiki/Types-and-Shapes).
 
 |Command|Usage|Description|Aliases|Permission|
 |-------|-----|-----------|-------|----------|

@@ -7,16 +7,16 @@ BlockSniper has a lot of commands, subcommands and information. These can all be
 ## Quick Navigation
 
 * [Brush](https://github.com/Sandertv/BlockSniper/wiki/Brush)
-* [Commands](https://github.com/Sandertv/BlockSniper/wiki/Commands)
-  + [Brush](https://github.com/Sandertv/BlockSniper/wiki/Commands#brush-command)
-  + [Clone](https://github.com/Sandertv/BlockSniper/wiki/Commands#clone-command)
-  + [Paste](https://github.com/Sandertv/BlockSniper/wiki/Commands#paste-command)
-  + [Undo](https://github.com/Sandertv/BlockSniper/wiki/Commands#undo-command)
-  + [BlockSniper](https://github.com/Sandertv/BlockSniper/wiki/Commands#blocksniper-command)
-* [Types and Shapes](https://github.com/Sandertv/BlockSniper/wiki/Types-and-Shapes)
-  + [Shapes](https://github.com/Sandertv/BlockSniper/wiki/Types-and-Shapes#shapes)
-  + [Types](https://github.com/Sandertv/BlockSniper/wiki/Types-and-Shapes#types)
-* [Tips and Tricks](https://github.com/Sandertv/BlockSniper/wiki/Tips-and-Tricks)
+* [Commands](https://github.com/BlockHorizons/BlockSniper/wiki/Commands)
+  + [Brush](https://github.com/BlockHorizons/BlockSniper/wiki/Commands#brush-command)
+  + [Clone](https://github.com/BlockHorizons/BlockSniper/wiki/Commands#clone-command)
+  + [Paste](https://github.com/BlockHorizons/BlockSniper/wiki/Commands#paste-command)
+  + [Undo](https://github.com/BlockHorizons/BlockSniper/wiki/Commands#undo-command)
+  + [BlockSniper](https://github.com/BlockHorizons/BlockSniper/wiki/Commands#blocksniper-command)
+* [Types and Shapes](https://github.com/BlockHorizons/BlockSniper/wiki/Types-and-Shapes)
+  + [Shapes](https://github.com/BlockHorizons/BlockSniper/wiki/Types-and-Shapes#shapes)
+  + [Types](https://github.com/BlockHorizons/BlockSniper/wiki/Types-and-Shapes#types)
+* [Tips and Tricks](https://github.com/BlockHorizons/BlockSniper/wiki/Tips-and-Tricks)
 
 
 

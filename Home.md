@@ -1,6 +1,6 @@
 # Welcome to the BlockSniper wiki! <a href="https://github.com/BlockHorizons/BlockSniper"><img src="https://github.com/BlockHorizons/BlockSniper/blob/master/resources/BlockSniperLogo.png" width="50" height="50" align="right"></a>
 
-BlockSniper has a lot of commands, subcommands and information. These can all be found in this wiki. The wiki will also teach you how to make using the brush more efficient and fast, which will allow you to make even better creations.
+BlockSniper has a lot of commands, subcommands and information. These can all be found in this wiki. The wiki will also teach you how to make using the brush more efficient and fast, which will allow you to make even better creations in shorter time.
 
 ---
 

@@ -12,11 +12,11 @@ You can always manually open the GUI with /b to open up the complete menu.
 |Shape|[shape: text]|Changes the brush shape|Sphere|
 |Type|[type: text]|Changes the brush type|Fill|
 |Blocks|[block[,block2]: text]|Changes the brush blocks|Stone|
-|Height|[height: number]|Changes the brush height for cylinders and cuboids|1(true)|
+|Height|[height: number]|Changes the brush height for cylinders and cuboids|0|
 |Obsolete|[block[,block2]: text]|Changes the brush obsolete for replacing|Air|
-|Perfect|[perfect: bool]|Changes spheres to (non-)perfect spheres|1(true)|
-|Decrement|[decrement: bool]|Changes brush to (non-)decrementing brush|0(false)|
-|Hollow|[hollow: bool]|Changes brush to (non-)hollow brush|0(false)|
+|Perfect|[perfect: bool]|Changes spheres to (non-)perfect spheres|On|
+|Decrement|[decrement: bool]|Changes brush to (non-)decrementing brush|Off|
+|Hollow|[hollow: bool]|Changes brush to (non-)hollow brush|Off|
 |Biome|[biome: text]|Changes the biome for biome brush|plains|
 |Tree|[tree: text]|Changes the tree type for tree brush|oak|
 

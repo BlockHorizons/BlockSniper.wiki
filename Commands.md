@@ -5,28 +5,12 @@ Every command available will be listed here.
 ---
 
 ### Brush Command
-The brush command allows you to change properties of the Brush, which is a Golden Carrot. The Brush command is the most important command of BlockSniper. For a full list of types and shapes, please refer to the [Types and Shapes Documentation](https://github.com/BlockHorizons/BlockSniper/wiki/Types-and-Shapes).
+The brush command allows you to change properties of the Brush, which is a Golden Carrot. As of the 2.0.0 update of BlockSniper, the brush can now be edited through a GUI, which can be automatically opened or opened using this command. For a full list of types and shapes, please refer to the [Types and Shapes Documentation](https://github.com/BlockHorizons/BlockSniper/wiki/Types-and-Shapes).
 
 |Command|Usage|Description|Aliases|Permission|
 |-------|-----|-----------|-------|----------|
-|/brush|/brush [parameter] [value]|Changes properties of the Brush|/b|blocksniper.command.brush
+|/brush|/brush|Opens up the brush GUI to modify BlockSniper related features|/b|blocksniper.command.brush|
 
-#### Parameters
-|Parameter|Usage|Description|Default|Alias|
-|---------|-----|-----------|-------|-----|
-|Preset|preset [new/delete/list]|Add, delete or list presets|-|pr|
-|Reset|reset|Resets brush to default|-|re|
-|Size|size [number]|Changes the brush size|1|si|
-|Shape|shape [shape]|Changes the brush shape|Sphere|sh|
-|Type|type [type]|Changes the brush type|Fill|ty|
-|Blocks|blocks [block[,block2]]|Changes the brush blocks|Stone|bl|
-|Height|height [number]|Changes the brush height for cylinders and cuboids|1(true)|he|
-|Obsolete|obsolete [block[,block2]]|Changes the brush obsolete for replacing|Air|ob|
-|Perfect|perfect [0/1]|Changes spheres to (non-)perfect spheres|1(true)|pe|
-|Decrement|decrement [0/1]|Changes brush to (non-)decrementing brush|0(false)|de|
-|Hollow|hollow [0/1]|Changes brush to (non-)hollow brush|0(false)|ho|
-|Biome|biome [name]|Changes the biome for biome brush|plains|bi|
-|Tree|tree [name/ID]|Changes the tree type for tree brush|oak|tr|
 ---
 
 ### Clone Command

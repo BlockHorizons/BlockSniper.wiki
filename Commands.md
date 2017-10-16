@@ -18,13 +18,13 @@ The Clone command allows copying or making a template from the given selection. 
 
 |Command|Usage|Description|Aliases|Permission|
 |-------|-----|-----------|-------|----------|
-|/clone|/clone [parameter] [radiusXheight] [name]|Clones the area you are watching||blocksniper.command.clone|
+|/clone|/clone [parameter: text] [name: text]|Clones the area you are watching with the current brush size and shape||blocksniper.command.clone|
 
 #### Parameters
 |Parameter|Usage|Description|
 |---------|-----|-----------|
-|Template|template [radiusXheight] [name]|Clones the block selection to a sharable file in the templates folder|
-|Copy|copy [radiusXheight]|Clones the block selection virtually to paste later|
+|Template|template [name: text]|Clones the block selection with the current brush size and shape to a sharable file in the templates folder|
+|Copy|copy|Clones the block selection with the current brush size and shape|
 
 ---
 
@@ -33,22 +33,23 @@ The Paste command allows pasting the latest copy or template from a file to your
 
 |Command|Usage|Description|Aliases|Permission|
 |-------|-----|-----------|-------|----------|
-|/paste|/paste [parameter] [name]|Pastes the given copy or template on the location looked at||blocksniper.command.paste|
+|/paste|/paste [parameter: text] [name: text]|Pastes the given copy or template on the location looked at||blocksniper.command.paste|
 
 #### Parameters
 |Parameter|Usage|Description|
 |---------|-----|-----------|
-|Template|template [name]|Imports the given template from the file and pastes it on the location looked at|
+|Template|template [name: text]|Imports the given template from the file and pastes it on the location looked at|
 |Copy|copy|Pastes the latest copy on the location looked at|
 
 ---
 
-### Undo Command
-The Undo Command allows you to revert the last modification done, for when you make a mistake.
+### Undo/Redo Command
+The Undo and Redo Commands allow you to revert the last modification done, for when you make a mistake.
 
 |Command|Usage|Description|Aliases|Permission|
 |-------|-----|-----------|-------|----------|
-|/undo|/undo [amount]|Undoes the last modification done||blocksniper.command.undo
+|/undo|/undo [amount: int]|Undoes the last modification done|/u|blocksniper.command.undo|
+|/redo|/redo [amount: int]|Undoes the last undone modification||blocksniper.command.redo|
 
 ---
 
@@ -57,6 +58,6 @@ The BlockSniper command allows you to list or change some plugin related stuff.
 
 |Command|Usage|Description|Aliases|Permission|
 |-------|-----|-----------|-------|----------|
-|/blocksniper|/blocksniper [reload/language] [lang]|Get information or change things related to the plugin|/bs|blocksniper.command.blocksniper|
+|/blocksniper|/blocksniper [reload/language: text] [lang: text]|Get information or change things related to the plugin|/bs|blocksniper.command.blocksniper|
 
 ---

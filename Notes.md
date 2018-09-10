@@ -11,3 +11,5 @@ Before installing the new version, please note:
 * Make sure to check if the API the message tells you is compatible with the current PocketMine version of your server. This can be checked with the /version command. If not, you will have to either update your PocketMine phar or wait with updating to the new BlockSniper version you got a notification from.
 
 ---
+
+**BlockSniper is in the need of a video that can show the capabilities of the plugin.** Have you made a video, or will you make a video showcasing the plugin? Contact us on the BlockHorizons discord for it to be featured on the [Videos page](https://github.com/BlockHorizons/BlockSniper/wiki/Videos).

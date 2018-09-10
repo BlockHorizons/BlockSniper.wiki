@@ -13,7 +13,7 @@ blocksniper.type
 blocksniper.shape
 ```
 
-In order to allow a player to use BlockSniper whever he wants in a plot world, the following permission should be granted:
+In order to allow a player to use BlockSniper whever they want in a plot world, the following permission should be granted:
 ```
 blocksniper-myplot.bypass
 ```

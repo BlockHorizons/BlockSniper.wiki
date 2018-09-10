@@ -29,7 +29,10 @@ BlockSniper separates brushing in two groups; Shapes, and Types. Shapes are the 
 |TopLayer|Lays a layer of blocks on the top of terrain, uses height for a bigger layer|blocksniper.type.toplayer|
 |ReplaceAll|Replaces all non-air and non-plant blocks with brush blocks|blocksniper.type.replaceall|
 |SnowCone|Lays a carpet of snow layers on top of the terrain|blocksniper.type.snowcone|
-|Tree|Places a tree on top of the target block|blocksniper.type.tree|
+|Tree|Places a custom tree at the target block|blocksniper.type.tree|
+|Freeze|Freezes water, extinguishes fire etc.|blocksniper.type.freeze|
+|Warm|Melts snow, melts ice etc.|blocksniper.type.warm|
+|Heat|Melts snow and ice, burns grass and leaves, makes water evaporate|blocksniper.type.heat|
 
 * Biome brush is known to not show up immediately. To see the result, reload the chunk by teleporting away.
 

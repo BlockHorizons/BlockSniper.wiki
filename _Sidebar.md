@@ -12,3 +12,4 @@
 * [Custom Trees](https://github.com/BlockHorizons/BlockSniper/wiki/Custom-Trees)
 * [MyPlot Integration](https://github.com/BlockHorizons/BlockSniper/wiki/MyPlot-Integration)
 * [Tips and Examples](https://github.com/BlockHorizons/BlockSniper/wiki/Tips-and-Examples)
+* [Notes](https://github.com/BlockHorizons/BlockSniper/wiki/Notes)

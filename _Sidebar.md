@@ -9,5 +9,6 @@
 * [Types and Shapes](https://github.com/BlockHorizons/BlockSniper/wiki/Types-and-Shapes)
   + [Shapes](https://github.com/BlockHorizons/BlockSniper/wiki/Types-and-Shapes#shapes)
   + [Types](https://github.com/BlockHorizons/BlockSniper/wiki/Types-and-Shapes#types)
+* [Custom Trees](https://github.com/BlockHorizons/BlockSniper/wiki/Custom-Trees)
 * [MyPlot Integration](https://github.com/BlockHorizons/BlockSniper/wiki/MyPlot-Integration)
 * [Tips and Examples](https://github.com/BlockHorizons/BlockSniper/wiki/Tips-and-Examples)

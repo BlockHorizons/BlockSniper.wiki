@@ -13,3 +13,5 @@ Before installing the new version, please note:
 ---
 
 **BlockSniper is in the need of a video that can show the capabilities of the plugin.** Have you made a video, or will you make a video showcasing the plugin? Contact us on the BlockHorizons discord for it to be featured on the [Videos page](https://github.com/BlockHorizons/BlockSniper/wiki/Videos).
+
+---

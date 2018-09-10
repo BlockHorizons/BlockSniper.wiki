@@ -18,11 +18,9 @@ You can always manually open the GUI with /b to open up the complete menu.
 |Blocks|[block[,block2]: text]|Changes the brush blocks|Stone|
 |Height|[height: number]|Changes the brush height for cylinders and cuboids|0|
 |Obsolete|[block[,block2]: text]|Changes the brush obsolete for replacing|Air|
-|Perfect|[perfect: bool]|Changes spheres to (non-)perfect spheres|On|
 |Decrement|[decrement: bool]|Changes brush to (non-)decrementing brush|Off|
 |Hollow|[hollow: bool]|Changes brush to (non-)hollow brush|Off|
 |Biome|[biome: text]|Changes the biome for biome brush|plains|
-|Tree|[tree: text]|Changes the tree type for tree brush|oak|
 
 For more information about the brush command, head over to the [Brush Command](https://github.com/BlockHorizons/BlockSniper/wiki/Commands#brush-command) page.
 For more information about the brush shapes and types, head over to the [Types and Shapes](https://github.com/BlockHorizons/BlockSniper/wiki/Types-and-Shapes) page.

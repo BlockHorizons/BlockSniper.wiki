@@ -13,7 +13,7 @@ The trees have a couple configurable properties. More may be added over time if 
 |Leaves Blocks|Leaves blocks are the blocks to use for the leaves of the tree. Multiple blocks may be separated using commas (,)|
 |Trunk Height|Trunk height is the height of the trunk of the tree. The leaves may reach slightly higher|
 |Trunk Width|Trunk width is the width of the trunk at the base of the tree. The width decreases further up|
-|Maximum Branch Length|Maximum branch length is the max length branches of the tree may be. They may be shorter than this size|
+|Maximum Branch Length|Maximum branch length is the max length branches of the tree may be. They may get generated shorter than this size|
 |Leaves Cluster Size|Leaves cluster size is the size that one ball of leaves at the end of a branch should be. It is the radius of this ball|
 
 

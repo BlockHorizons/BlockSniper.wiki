@@ -25,6 +25,7 @@ The Clone command allows copying or making a template from the given selection. 
 |---------|-----|-----------|
 |Template|template [name: text]|Clones the block selection with the current brush size and shape to a sharable file in the templates folder|
 |Copy|copy|Clones the block selection with the current brush size and shape|
+|Schematic|schematic [name: text]|Clones the block selection with the current brush size to a schematic file|
 
 ---
 
@@ -40,6 +41,7 @@ The Paste command allows pasting the latest copy or template from a file to your
 |---------|-----|-----------|
 |Template|template [name: text]|Imports the given template from the file and pastes it on the location looked at|
 |Copy|copy|Pastes the latest copy on the location looked at|
+|Schematic|schematic [name: text]|Imports the given schematic from the file and pastes it at the location looked at|
 
 ---
 
@@ -58,6 +60,6 @@ The BlockSniper command allows you to list or change some plugin related stuff.
 
 |Command|Usage|Description|Aliases|Permission|
 |-------|-----|-----------|-------|----------|
-|/blocksniper|/blocksniper [reload/language: text] [lang: text]|Get information or change things related to the plugin|/bs|blocksniper.command.blocksniper|
+|/blocksniper|/blocksniper <reload|menu>|Get information or open the menu of BlockSniper|/bs|blocksniper.command.blocksniper|
 
 ---

@@ -6,6 +6,7 @@ BlockSniper has a lot of commands, subcommands and information. These can all be
 
 ## Quick Navigation
 
+* [Home](https://github.com/BlockHorizons/BlockSniper/wiki)
 * [Brush](https://github.com/BlockHorizons/BlockSniper/wiki/Brush)
 * [Commands](https://github.com/BlockHorizons/BlockSniper/wiki/Commands)
   + [Brush](https://github.com/BlockHorizons/BlockSniper/wiki/Commands#brush-command)
@@ -16,6 +17,8 @@ BlockSniper has a lot of commands, subcommands and information. These can all be
 * [Types and Shapes](https://github.com/BlockHorizons/BlockSniper/wiki/Types-and-Shapes)
   + [Shapes](https://github.com/BlockHorizons/BlockSniper/wiki/Types-and-Shapes#shapes)
   + [Types](https://github.com/BlockHorizons/BlockSniper/wiki/Types-and-Shapes#types)
+* [Custom Trees](https://github.com/BlockHorizons/BlockSniper/wiki/Custom-Trees)
+* [MyPlot Integration](https://github.com/BlockHorizons/BlockSniper/wiki/MyPlot-Integration)
 * [Tips and Examples](https://github.com/BlockHorizons/BlockSniper/wiki/Tips-and-Examples)
 
 

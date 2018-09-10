@@ -1,6 +1,6 @@
 # BlockSniper Notes<a href="https://github.com/BlockHorizons/BlockSniper"><img src="https://github.com/BlockHorizons/BlockSniper/blob/master/resources/BlockSniperLogo.png" width="50" height="50" align="right"></a>
 
-*As of update 3.1.0, BlockSniper automatically scans if there is a new release of the plugin.* The message will show something like this:
+**As of update 3.1.0, BlockSniper automatically scans if there is a new release of the plugin.** The message will show something like this:
 ```
 [17:42:29] [Server thread/INFO]: [BlockSniper] Version 3.1.1 has been released for API 3.2.0 - 3.2.2. Download the new release at https://poggit.pmmp.io/r/41484
 ```

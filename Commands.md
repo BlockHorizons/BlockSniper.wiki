@@ -60,6 +60,6 @@ The BlockSniper command allows you to list or change some plugin related stuff.
 
 |Command|Usage|Description|Aliases|Permission|
 |-------|-----|-----------|-------|----------|
-|/blocksniper|/blocksniper <reload|menu>|Get information or open the menu of BlockSniper|/bs|blocksniper.command.blocksniper|
+|/blocksniper|/blocksniper <reload\|menu>|Get information or open the menu of BlockSniper|/bs|blocksniper.command.blocksniper|
 
 ---

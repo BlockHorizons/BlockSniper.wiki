@@ -1,1 +1,1 @@
-Copyright (c) BlockHorizons 2017-2018 (Apache License 2.0)
+Copyright (c) BlockHorizons 2017-2018 - Apache License 2.0

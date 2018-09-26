@@ -7,7 +7,7 @@
 
 Before installing the new version, please note:
 * A new patch version (the last number in the version) usually indicates that bug fixes have been made. It is recommended to update to this version as soon as possible.
-* A new major version (the first number) or a new minor (the second) are usually no critical updates. Updating is usually not very important.
+* A new major version (the first number) or a new minor (the second) are usually no critical updates. Updating is usually not very important, as these will mostly include new features.
 * Make sure to check if the API the message tells you is compatible with the current PocketMine version of your server. This can be checked with the /version command. If not, you will have to either update your PocketMine phar or wait with updating to the new BlockSniper version you got a notification from.
 
 ---

@@ -56,7 +56,7 @@ The Undo and Redo Commands allow you to revert the last modification done, for w
 ---
 
 ### BlockSniper Command
-The BlockSniper command allows you to list or change some plugin related stuff.
+The BlockSniper command allows you to list information about the plugin and to reload the plugin.
 
 |Command|Usage|Description|Aliases|Permission|
 |-------|-----|-----------|-------|----------|

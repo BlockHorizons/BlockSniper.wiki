@@ -1,6 +1,6 @@
 # BlockSniper MyPlot Integration <a href="https://github.com/BlockHorizons/BlockSniper"><img src="https://github.com/BlockHorizons/BlockSniper/blob/master/resources/BlockSniperLogo.png" width="50" height="50" align="right"></a>
 
-BlockSniper has builtin integration with the MyPlot plugin, which can be found [here](https://poggit.pmmp.io/p/MyPlot/). The plugin is perfect for allowing players to have their own chunk of the world that they can build however they want. BlockSniper has a setting to enable MyPlot integration in the Configuration tab in the UI. Enabling this setting and having MyPlot installed will disallow players to use BlockSniper outside of their own plots. The same counts for operators by default.
+BlockSniper has builtin integration with the [MyPlot plugin](https://poggit.pmmp.io/p/MyPlot/). The plugin is perfect for allowing players to have their own chunk of the world that they can shape however they want. BlockSniper has a setting to enable MyPlot integration in the Configuration tab in the UI. Enabling this setting and having MyPlot installed will disallow players to use BlockSniper outside of their own plots. The same counts for operators by default.
 
 ---
 

@@ -10,6 +10,5 @@
   + [Types](Types-and-Shapes#types)
 * [Custom Trees](Custom-Trees)
 * [MyPlot Integration](MyPlot-Integration)
-* [Tips and Examples](Tips-and-Examples)
 * [Notes](Notes)
 * [Videos](Videos)

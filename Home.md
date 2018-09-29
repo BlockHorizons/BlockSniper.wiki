@@ -11,7 +11,7 @@ BlockSniper has a lot of commands, subcommands and information. These can all be
   + [Brush](Commands#brush-command)
   + [Clone](Commands#clone-command)
   + [Paste](Commands#paste-command)
-  + [Undo/Redo](Commands#undo-command)
+  + [Undo/Redo](Commands#undoredo-command)
   + [BlockSniper](Commands#blocksniper-command)
 * [Types and Shapes](Types-and-Shapes)
   + [Shapes](Types-and-Shapes#shapes)

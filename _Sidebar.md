@@ -1,4 +1,3 @@
-* [Home](/)
 * [Brush](Brush)
 * [Commands](Commands)
   + [Brush](Commands#brush-command)

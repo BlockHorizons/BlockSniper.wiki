@@ -1,4 +1,5 @@
 * [Brush](Brush)
+* [Selection](Selection)
 * [Commands](Commands)
   + [Brush](Commands#brush-command)
   + [Clone](Commands#clone-command)

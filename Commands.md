@@ -14,7 +14,7 @@ The brush command allows you to change properties of the Brush, which is a Golde
 ---
 
 ### Clone Command
-The Clone command allows copying or making a template from the given selection. If you chose a template, it will be saved to a file and a name for the template needs to be given. If you chose a copy, no name is needed.
+The Clone command allows copying or making a template from the given selection. If you chose a template, it will be saved to a file and a name for the template needs to be given. If you chose a copy, no name is needed. Note that the selection will be copied relative to your target block.
 
 |Command|Usage|Description|Aliases|Permission|
 |-------|-----|-----------|-------|----------|

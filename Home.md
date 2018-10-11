@@ -7,6 +7,7 @@ BlockSniper has a lot of commands, subcommands and information. These can all be
 ## Quick Navigation
 
 * [Brush](Brush)
+* [Selection](Selection)
 * [Commands](Commands)
   + [Brush](Commands#brush-command)
   + [Clone](Commands#clone-command)
